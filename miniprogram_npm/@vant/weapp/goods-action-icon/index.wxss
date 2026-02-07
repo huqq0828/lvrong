@@ -1,0 +1,23 @@
+@import '../common/index.wxss';
+.van-goods-action-icon
+{display:-webkit-flex!important;display:flex!important;
+-webkit-flex-direction:column;
+flex-direction:column;
+-webkit-justify-content:center!important;
+justify-content:center!important;
+line-height:1!important;
+border:none!important;
+font-size:10px!important;
+font-size:var(--goods-action-icon-font-size,10px)!important;
+color:#646566!important;
+margin-right:10px;margin-right:var(--goods-action-icon-width,10px);
+color:var(--goods-action-icon-text-color,#646566)!important;
+width:35px!important;width:var(--goods-action-icon-height,35px)!important;
+height:50px!important;height:var(--goods-action-icon-height,50px)!important}
+
+.van-goods-action-icon__icon
+{display:-webkit-flex;
+  display:flex;margin:0 auto 5px;color:#333232;
+  color:var(--goods-action-icon-color,#333232);
+  font-size:18px;
+  font-size:var(--goods-action-icon-size,18px)}

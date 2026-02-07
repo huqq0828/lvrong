@@ -1,0 +1,127 @@
+{
+  "pages": [    
+    "pages/start/start",
+    "pages/about/index",   
+    "pages/address-add/index", 
+    "pages/category/category",  
+    "pages/deposit/pay",
+    "pages/goods/list",
+    "pages/goods/fav", 
+    "pages/goods-details/index",
+    "pages/goods-details/vop",
+    "pages/goods-details/cps-jd",
+   "pages/help/detail",
+    "pages/help/index",
+    "pages/index/index",  
+    "pages/idCheck/index",
+    "pages/live/index",
+    "pages/live2/index",
+    "pages/my/feedback",
+    "pages/my/index",
+    "pages/my/info",
+    "pages/my/setting",
+    "pages/my/info-menu",
+    "pages/notice/index",
+    "pages/notice/show",  
+    "pages/order-list/index",
+    "pages/order-list/cps",
+    "pages/order-details/index",
+    "pages/order-details/scan-result",
+    "pages/order/refundApply", 
+    "pages/select-address/index",
+    "pages/shop-cart/index",
+    "pages/shop/select",   
+    "pages/to-pay-order/index",
+    "pages/users/index",
+    "pages/users2/index",
+    "pages/users3/index",
+    "pages/wuliu/index",
+    "pages/withdraw/index"
+
+  ],
+  "window": {
+    "backgroundTextStyle":"light",
+    "navigationBarBackgroundColor": "#90C981",
+    "navigationBarTitleText": "绿融",
+    "navigationBarTextStyle":"white",
+    "onReachBottomDistance": 50
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#90C981",
+    "backgroundColor": "#fafafa",
+    "position": "bottom",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "images/nav/shouye.png",
+        "selectedIconPath": "images/nav/shouye.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/category/category",
+        "iconPath": "images/nav/ic_catefory_normal.png",
+        "selectedIconPath": "images/nav/ic_catefory_normal.png",
+        "text": "分类"
+      },
+      {
+        "pagePath": "pages/shop-cart/index",
+        "iconPath": "images/nav/gouwuche2.png",
+        "selectedIconPath": "images/nav/gouwuche2.png",
+        "text": "购物车"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "iconPath": "images/nav/wode1.png",
+        "selectedIconPath": "images/nav/wode1.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "获取离你最近的门店"
+    }
+  },
+  "usingComponents": {    
+    "float-menu": "/components/float-menu/index",
+    "parser":"/components/parser.20200414.min/parser",
+    "van-notice-bar": "@vant/weapp/notice-bar/index",
+    "van-search": "@vant/weapp/search/index",
+    "van-divider": "@vant/weapp/divider/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-count-down": "@vant/weapp/count-down/index",
+    "van-button": "@vant/weapp/button/index",
+    "van-cell": "@vant/weapp/cell/index",
+    "van-cell-group": "@vant/weapp/cell-group/index",
+    "van-tag": "@vant/weapp/tag/index",
+    "van-card": "@vant/weapp/card/index",
+    "van-progress": "@vant/weapp/progress/index",
+    "van-submit-bar": "@vant/weapp/submit-bar/index",
+    "van-field": "@vant/weapp/field/index",
+    "van-radio": "@vant/weapp/radio/index",
+    "van-radio-group": "@vant/weapp/radio-group/index",
+    "van-sidebar": "@vant/weapp/sidebar/index",
+    "van-sidebar-item": "@vant/weapp/sidebar-item/index",
+    "van-empty": "@vant/weapp/empty/index",
+    "van-goods-action": "@vant/weapp/goods-action/index",
+    "van-goods-action-icon": "@vant/weapp/goods-action-icon/index",
+    "van-goods-action-button": "@vant/weapp/goods-action-button/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-stepper": "@vant/weapp/stepper/index",
+    "van-sticky": "@vant/weapp/sticky/index",
+    "van-dialog": "@vant/weapp/dialog/index",
+    "van-swipe-cell": "@vant/weapp/swipe-cell/index",
+    "van-calendar": "@vant/weapp/calendar/index",
+    "van-switch": "@vant/weapp/switch/index",
+    "van-rate": "@vant/weapp/rate/index",
+    "van-uploader": "@vant/weapp/uploader/index",
+    "van-grid": "@vant/weapp/grid/index",
+    "van-grid-item": "@vant/weapp/grid-item/index",
+    "van-image": "@vant/weapp/image/index",
+    "van-tab": "@vant/weapp/tab/index",
+    "van-tabs": "@vant/weapp/tabs/index"
+  },
+  "sitemapLocation": "sitemap.json"
+}

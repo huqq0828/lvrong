@@ -1,0 +1,62 @@
+<view class="header-box">
+  商品基本信息
+</view>
+<view class="contain">
+
+<view class="row-box">
+  <view class="row-label">商品分类 
+    <picker bindchange="bindPickerChange" value="{{index}}" range="{{array}}">
+      <view class="fb-type">
+        <view class="type-label">{{array[index]}}</view>
+        <image class="type-icon" src="/images/1.1.png"></image>
+      </view>
+  </picker>
+  </view>
+</view>
+<view class="row-box">
+  <view class="row-label">商品名称</view>
+  <view class="right-text">
+    <input type="text" bindinput='addname' class="liuyan" placeholder="建议商品名称为：产地＋名称＋特点">
+    </input>
+  </view>
+</view>
+<view class="row-box">
+  <view class="row-label">商品价格</view>
+  <view class="right-text">
+    <input type="text" bindinput='addprice' class="liuyan">
+    </input>
+  </view>
+</view>
+<view class="row-box">
+  <view class="row-label">库存</view>
+  <view class="right-text">
+    <input type="text" bindinput='addnum' class="liuyan">
+    </input>
+  </view>
+</view>
+<view class="header-box">
+  商品图文信息
+</view>
+<view class="row-box">
+  <view class="row-label">详细介绍</view>
+  <view class="">
+    <textarea type="text" bindblur="addmore" class="liuyan2" placeholder="让顾客更加了解时蔬的生长情况,本身描述不能与产品实际相差过多,要真实描述...">
+    </textarea>
+  </view>
+  <view class="text-count">0/150</view>
+</view>
+
+<view class="row-box">
+  <button bindtap="upload" class="tui-btn-content">上传图片</button>
+  <image src="{{imgurl}}"></image>
+  <button bindtap="uploadvideo" class="tui-btn-content">上传视频</button>
+  <view class="space"></view>
+    <video src="{{videourl}}"></video>
+    <view class="space"></view>
+  <button bindtap="addData" class="tui-btn-content">提交</button>
+</view>
+
+</view>
+
+
+

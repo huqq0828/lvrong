@@ -1,0 +1,92 @@
+@import "/template/login/index.wxss";
+.header-box {
+  background: #EBF1E5;
+  padding: 32rpx;
+  color: #646665;
+  font-size: 36rpx;
+  font-weight: 600;
+  width: 100%;
+
+}
+.row-box {
+  width:100%;
+  display: block;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0 24rpx 10rpx;
+  border-bottom: 10rpx solid #EEEEEE;
+  border-left: 50rpx solid #EEEEEE;
+  border-right:50rpx solid #EEEEEE;
+}
+.row-label {
+  font-size: 36rpx;
+  color: #666;
+}
+.fb-type{
+  background: #fff;
+  margin-top: -40rpx;
+  display: flex;
+  padding-right: 40rpx;
+}
+.fb-type .type-label{
+  flex: 1;
+  color: #333;
+  font-size: 28rpx;
+}
+.fb-type .type-icon{
+  height: 36rpx;
+  width: 36rpx;
+}
+.right-text {
+  border: 2rpx solid #D0D0D0;
+  width: 90%;
+  margin-top: 5px;
+  margin-left: 7px;
+  border-radius:5px;
+}
+.liuyan {
+  width: 510rpx;
+  font-size: 30rpx;
+}
+.liuyan2 {
+left:50rpx;
+height: 100px;
+border-top: 20rpx solid #ffffff;
+width: 510rpx;
+font-size: 30rpx;
+}
+.text-count{
+   text-align: right;
+}
+.th-text {
+  width: 100%;
+  justify-content: center;
+  color: #000;
+  display: block;
+  height: 70rpx;
+  align-items: center;
+  max-height: 70rpx;
+}
+page,view,input,textarea {
+  display: block;
+  box-sizing: border-box;
+}
+image{
+  width:100%;
+}
+video{
+  margin-left: 12px;
+  width: 90%;
+}
+.tui-btn-content{
+  height: 50px;
+  width: 80%;
+
+  background: #46AE01;
+  color:rgb(255, 255, 255);
+}
+.space {
+  width: 100%;
+  height:40rpx;
+  background: #ffffff;
+}

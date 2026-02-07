@@ -1,0 +1,80 @@
+<!-- 轮播图 开始 -->
+<view class="swiper-container">
+  <swiper class="swiper1" indicator-dots="true" indicator-active-color="#fff" autoplay="true" circular interval="3000" duration="500">
+    <block wx:for="{{imgUrls}}">
+      <swiper-item class="swiper-imgs">
+        <image src="{{item}}" class="slide-image" />
+      </swiper-item>
+    </block>
+  </swiper>
+  <view class="search">
+    <input type="text" placeholder="输入搜索关键词" value="{{name}}" bindinput="bindinput" bindconfirm="bindconfirm"></input>
+    <image src="/images/icon/search.svg" bindtap="goSearch"></image>
+  </view>
+</view>
+<!-- 轮播图 结束 -->
+
+<!-- 商城 -->
+<view class="category-box">   
+ <view class="middle">
+  <view class="middle-content" wx:for="{{categories}}" wx:key="id">  
+    <view class="category-column {{activeCategoryId == item.id ? 'type-item-on' : ''}}" bindtap="tabClick" id="{{item.id}}">
+      <image mode="aspectFill" class="category-imgbox" src="{{item.icon}}"></image>
+      <view class="category-title">{{item.name}}</view>
+    </view>          
+  </view>
+</view>
+</view>
+<!-- 商城结束 -->
+
+<!-- 商家模块 -->
+<view class="container">
+<view class="weui-loadmore weui-loadmore_line">
+    <view class="weui-loadmore__tips weui-loadmore__tips_in-line">商家服务</view>
+</view>
+<view class="floor_list">
+    <navigator url="/pages/users/index">
+      <view class="img1">
+        <image src="/images/4.png"></image>
+      </view>
+     </navigator>
+    <navigator url="/pages/users2/index">
+      <view class="img2">
+        <image src="/images/6.2.jpg"></image>
+      </view>
+    </navigator>
+    <navigator url="/pages/live/index">
+      <view class="img1">
+        <image src="/images/5.png"></image>
+      </view>
+    </navigator>
+    <navigator url="/pages/live2/index">
+      <view class="img2">
+        <image src="/images/7.png"></image>
+      </view>
+    </navigator>
+</view>
+<!-- 商家模块结束 -->
+
+<!-- 商品列表模块 -->
+  <view class='space'></view>
+  <view class="weui-loadmore weui-loadmore_line">
+    <view class="weui-loadmore__tips weui-loadmore__tips_in-line">商品列表</view>
+  </view>
+  <view class="goods-container">
+    <view class="goods-box" wx:for="{{goods}}" wx:key="id" bindtap="toDetailsTap" data-id="{{item.id}}">
+      <view class="img-box">
+        <image src="{{item.pic}}" class="image" mode="aspectFill" lazy-load="true" />
+      </view>
+      <view class="goods-title">{{item.name}}</view>
+      <view style='display:flex;'>
+        <view class="goods-price">¥ {{item.minPrice}}</view>
+        <view wx:if="{{item.originalPrice && item.originalPrice > 0}}" class="goods-price" style='color:#aaa;text-decoration:line-through'>¥ {{item.originalPrice}}</view>
+      </view>
+    </view>
+  </view>
+  <view hidden="{{loadingMoreHidden ? true : false}}" class="weui-loadmore weui-loadmore_line" style='margin-top:60rpx;margin-bottom:30rpx;'>
+    <view class="weui-loadmore__tips weui-loadmore__tips_in-line">没有更多啦</view>
+  </view>
+  <!-- 商品列表模块 -->
+</view>
